@@ -1,642 +1,259 @@
+# 🎙️ VoiceStudio – AI-Powered Text-to-Speech Application
+
+VoiceStudio is a full-stack web application that converts written text into natural-sounding speech. It supports multilingual voices, customizable audio settings, document processing, AI-powered text enhancement, and personalized speech management.
 
+## 🌐 Live Demo
 
-\# Voice Studio – Text-to-Speech Application
+- Frontend: https://voice-studio-sigma-three.vercel.app
+- Backend: https://voicestudio-backend-ilwg.onrender.com
+- GitHub: https://github.com/rajavardhankaipa3/VoiceStudio
 
+## 🚀 Features
 
+### Core Features
 
-Voice Studio is a full-stack web application that converts
+- Text-to-speech conversion
+- Multilingual voice selection
+- Adjustable speech speed, pitch, and volume
+- Audio playback and MP3 download
+- Responsive user interface
 
-written text into natural-sounding speech. It allows users
+### User Management
 
-to select different languages and voices, generate speech,
+- User registration and login
+- JWT-based authentication
+- Password hashing using bcrypt
+- Protected routes
+- Session management
 
-listen to audio, and download generated MP3 files.
+### Advanced Features
 
+- Personalized speech history
+- Favorite speech recordings
+- Cloud-based audio storage
+- PDF and Word document text extraction
+- AI-powered grammar correction
+- Text summarization
+- Text rewriting
+- Conversational text enhancement
+- Daily usage monitoring
 
+### Administrator Features
 
-The project demonstrates full-stack web development,
+- Role-based access control
+- Administrator dashboard
+- User statistics
+- User search and filtering
+- User activation and deactivation
+- Administrator account protection
 
-REST API integration, responsive UI design, backend
+## 🛠️ Technology Stack
 
-security, and audio file management.
+| Category | Technologies |
+|---|---|
+| Frontend | React.js, Vite, CSS |
+| Backend | Node.js, Express.js |
+| Database | MongoDB Atlas, Mongoose |
+| Authentication | JWT, bcrypt |
+| Text-to-Speech | Microsoft Edge TTS |
+| Artificial Intelligence | Groq API |
+| Cloud Storage | Cloudinary |
+| Document Processing | pdf-parse, Mammoth, Multer |
+| API Testing | Postman |
+| Version Control | Git, GitHub |
+| Frontend Deployment | Vercel |
+| Backend Deployment | Render |
 
+## 🏗️ System Architecture
 
+User → React Frontend → Express REST API → MongoDB Atlas
 
-\## Features
+The backend integrates with Microsoft Edge TTS for speech generation, Groq for AI text enhancement, and Cloudinary for audio storage.
 
+## 📊 Daily Usage Limits
 
+| Feature | Limit |
+|---|---|
+| Speech generation | 50 requests per day |
+| AI enhancement | 20 requests per day |
+| Document extraction | 10 requests per day |
+| Characters per speech | 500 characters |
+| Document upload size | 5 MB |
 
-\- Text-to-speech conversion
+## 🔒 Security Features
 
-\- Support for 8 language and locale options
+- JWT authentication
+- Secure password hashing
+- Role-based authorization
+- Protected audio access
+- API rate limiting
+- Input validation
+- CORS configuration
+- Helmet security middleware
+- Environment-based credential management
 
-\- 16 male and female voice options
+## 📸 Application Screenshots
 
-\- Dynamic voice selection based on language
+### 1. User Dashboard
 
-\- Audio playback using an integrated audio player
+![Dashboard](screenshots/01-live-dashboard.png)
 
-\- MP3 audio download
+### 2. Speech Generation
 
-\- Real-time character and word counting
+![Speech Generation](screenshots/02-live-speech-generation.png)
 
-\- Maximum 500-character input validation
+### 3. Speech History
 
-\- Loading animations and progress indicators
+![Speech History](screenshots/03-live-history.png)
 
-\- Responsive dark-themed user interface
+### 4. Favorites
 
-\- Success and error notifications
+![Favorites](screenshots/04-live-favorites.png)
 
-\- REST API endpoints
+### 5. Document Upload
 
-\- API rate limiting
+![Document Upload](screenshots/05-live-document-upload.png)
 
-\- Automatic cleanup of expired audio files
+### 6. AI Text Enhancement
 
+![AI Enhancement](screenshots/06-live-ai-enhancement.png)
 
+## 📦 Local Installation
 
-\## Technology Stack
+### Prerequisites
 
+- Node.js
+- npm
+- Git
+- MongoDB Atlas account
+- Cloudinary account
+- Groq API key
 
+### Clone the Repository
 
-\### Frontend
+    git clone https://github.com/rajavardhankaipa3/VoiceStudio.git
+    cd VoiceStudio
 
+### Backend Setup
 
+    cd server
+    npm ci
 
-\- React.js
+Create a `.env` file using `.env.example` as a reference.
 
-\- Vite
+Configure the following environment variables:
 
-\- JavaScript
-
-\- HTML5
-
-\- CSS3
-
-\- Axios
-
-
-
-\### Backend
-
-
-
-\- Node.js
-
-\- Express.js
-
-\- node-edge-tts
-
-\- Helmet
-
-\- CORS
-
-\- Express Rate Limit
-
-\- dotenv
-
-
-
-\### Development Tools
-
-
-
-\- Visual Studio Code
-
-\- Postman
-
-\- Git
-
-\- GitHub
-
-\- Nodemon
-
-
-
-\## Supported Languages
-
-
-
-| Language | Locale |
-
-|----------|--------|
-
-| English (US) | en-US |
-
-| English (India) | en-IN |
-
-| Hindi | hi-IN |
-
-| Telugu | te-IN |
-
-| Tamil | ta-IN |
-
-| Spanish | es-ES |
-
-| French | fr-FR |
-
-| German | de-DE |
-
-
-
-\## System Architecture
-
-
-## Application Screenshots
-
-### Main Interface
-
-![Voice Studio Homepage](screenshots/homepage.png)
-
-### Language and Voice Selection
-
-![Voice Selection](screenshots/voice-selection.png)
-
-### Successful Speech Generation
-
-![Speech Generation](screenshots/speech-generated.png)
-
-### Input Validation
-
-![Input Validation](screenshots/validation.png)
-
-### API Testing with Postman
-
-![API Testing](screenshots/api-testing.png)
-
-
-```mermaid
-
-flowchart TD
-
-&#x20;   A\[User] --> B\[React Frontend]
-
-&#x20;   B --> C\[Axios REST API]
-
-&#x20;   C --> D\[Express Backend]
-
-&#x20;   D --> E\[Input Validation]
-
-&#x20;   E --> F\[Edge TTS Service]
-
-&#x20;   F --> G\[Generated MP3 File]
-
-&#x20;   G --> D
-
-&#x20;   D --> B
-
-&#x20;   B --> H\[Audio Playback and Download]
-
-```
-
-
-
-\## Project Structure
-
-
-
-```text
-
-TextToSpeechApp/
-
-├── client/
-
-│   ├── src/
-
-│   │   ├── services/
-
-│   │   │   └── api.js
-
-│   │   ├── App.jsx
-
-│   │   ├── App.css
-
-│   │   └── index.css
-
-│   ├── .env.example
-
-│   ├── package.json
-
-│   └── package-lock.json
-
-├── server/
-
-│   ├── controllers/
-
-│   ├── routes/
-
-│   ├── services/
-
-│   ├── utils/
-
-│   ├── .env.example
-
-│   ├── server.js
-
-│   ├── package.json
-
-│   └── package-lock.json
-
-├── postman/
-
-│   └── Voice Studio APIs.postman\_collection.json
-
-├── .gitignore
-
-└── README.md
-
-```
-
-
-
-\## Installation and Setup
-
-
-
-\### Prerequisites
-
-
-
-\- Node.js compatible with the project's dependencies
-
-\- npm
-
-\- Git
-
-\- Internet connection
-
-
-
-\### 1. Clone the Repository
-
-
-
-Clone this repository using Git and navigate into
-
-the downloaded project directory.
-
-
-
-\### 2. Configure the Backend
-
-
-
-Open a terminal in the project root.
-
-
-
-```powershell
-
-cd server
-
-npm install
-
-Copy-Item .env.example .env
-
-```
-
-
-
-Backend environment configuration:
-
-
-
-```env
-
-PORT=5000
-
-CLIENT\_URL=http://localhost:5173
-
-NODE\_ENV=development
-
-```
-
-
+    PORT=5000
+    NODE_ENV=development
+    CLIENT_URL=http://localhost:5173
+    MONGODB_URI=your_mongodb_connection_string
+    JWT_SECRET=your_secure_jwt_secret
+    JWT_EXPIRES_IN=1d
+    GROQ_API_KEY=your_groq_api_key
+    GROQ_MODEL=openai/gpt-oss-20b
+    CLOUDINARY_CLOUD_NAME=your_cloud_name
+    CLOUDINARY_API_KEY=your_api_key
+    CLOUDINARY_API_SECRET=your_api_secret
 
 Start the backend:
 
+    npm start
 
+### Frontend Setup
 
-```powershell
+Open another terminal:
 
-npm run dev
+    cd client
+    npm ci
 
-```
+Create a `.env` file:
 
-
-
-Backend URL:
-
-
-
-http://localhost:5000
-
-
-
-\### 3. Configure the Frontend
-
-
-
-Open a separate terminal in the project root.
-
-
-
-```powershell
-
-cd client
-
-npm install
-
-Copy-Item .env.example .env
-
-```
-
-
-
-Frontend environment configuration:
-
-
-
-```env
-
-VITE\_SERVER\_URL=http://localhost:5000
-
-```
-
-
+    VITE_SERVER_URL=http://localhost:5000
 
 Start the frontend:
 
-
-
-```powershell
-
-npm run dev
-
-```
-
-
-
-Frontend URL:
-
-
-
-http://localhost:5173
-
-
-
-\## API Documentation
-
-
-
-| Method | Endpoint | Description |
-
-|--------|----------|-------------|
-
-| GET | / | API status |
-
-| GET | /api/health | Backend health check |
-
-| GET | /api/voices | Retrieve all supported voices |
-
-| GET | /api/voices?language=te-IN | Filter voices by language |
-
-| POST | /api/tts | Generate speech from text |
-
-| GET | /audio/:filename | Retrieve generated audio |
-
-
-
-\### Generate Speech
-
-
-
-Endpoint:
-
-
-
-POST /api/tts
-
-
-
-Request body:
-
-
-
-```json
-
-{
-
-&#x20; "text": "Welcome to Voice Studio.",
-
-&#x20; "language": "en-US",
-
-&#x20; "voice": "en-US-JennyNeural"
-
-}
-
-```
-
-
-
-Example successful response:
-
-
-
-```json
-
-{
-
-&#x20; "success": true,
-
-&#x20; "message": "Speech generated successfully.",
-
-&#x20; "audioUrl": "/audio/example.mp3"
-
-}
-
-```
-
-
-
-The actual audio filename is generated dynamically.
-
-
-
-\## API Testing
-
-
-
-The Postman collection is available in the postman
-
-directory.
-
-
-
-The API testing process covers:
-
-
-
-\- Backend health check
-
-\- Retrieval of supported voices
-
-\- Language-based voice filtering
-
-\- Successful speech generation
-
-\- Empty text validation
-
-\- Invalid voice validation
-
-\- Character limit validation
-
-\- Unknown endpoint handling
-
-\- API rate limiting
-
-
-
-Import the collection into Postman and configure the
-
-base\_url variable as http://localhost:5000.
-
-
-
-\## Security and Validation
-
-
-
-\- HTTP security headers using Helmet
-
-\- Environment-based CORS configuration
-
-\- Maximum request body size of 20 KB
-
-\- Maximum text length of 500 characters
-
-\- Language and voice compatibility validation
-
-\- Rate limiting of 10 speech requests per minute
-
-&#x20; per client IP
-
-\- Centralized error handling
-
-\- Environment configuration excluded from Git
-
-\- Unique filenames for generated audio files
-
-
-
-\## Audio File Management
-
-
-
-Generated MP3 files are temporarily stored in the
-
-server/audio directory.
-
-
-
-The backend checks for expired audio files every
-
-15 minutes and removes files older than one hour.
-
-
-
-Users should download their audio before it expires.
-
-
-
-\## How to Use
-
-
-
-1\. Enter text in the input area.
-
-2\. Select a preferred language.
-
-3\. Choose an available voice.
-
-4\. Click Generate Speech.
-
-5\. Listen to the generated audio.
-
-6\. Download the MP3 file if required.
-
-
-
-\## Limitations
-
-
-
-\- An active internet connection is required for
-
-&#x20; speech generation.
-
-\- Text input is limited to 500 characters per request.
-
-\- Generated audio files are temporary.
-
-\- The application depends on an external speech service
-
-&#x20; through the unofficial node-edge-tts package.
-
-\- External service changes may affect speech generation.
-
-\- Generated audio URLs are not protected by authentication.
-
-\- Persistent user accounts and conversion history
-
-&#x20; are not currently implemented.
-
-
-
-\## Future Enhancements
-
-
-
-\- Speech speed and pitch controls
-
-\- Additional languages and voices
-
-\- User authentication
-
-\- Text file upload
-
-\- Persistent conversion history
-
-\- Cloud-based audio storage
-
-\- Accessibility improvements
-
-
-
-\## Project Status
-
-
-
-Core development and local API testing are completed.
-
-Deployment is planned as the next stage.
-
-
-
-\## Author
-
-
-
-Kaipa Venkata Raja Vardhan Reddy
-
-
+    npm run dev
+
+Open http://localhost:5173 in your browser.
+
+## 🔗 REST API Modules
+
+| Module | Base Endpoint |
+|---|---|
+| Authentication | /api/auth |
+| Text-to-Speech | /api/tts |
+| Speech History | /api/history |
+| Favorites | /api/favorites |
+| AI Enhancement | /api/ai |
+| Document Processing | /api/documents |
+| Daily Usage | /api/usage |
+| Administration | /api/admin |
+| Health Check | /api/health |
+
+## 🧪 Testing
+
+The application includes functionality for testing:
+
+- Authentication and authorization
+- Speech generation
+- Audio playback and downloads
+- Speech history and favorites
+- Document extraction
+- AI text enhancement
+- Daily usage restrictions
+- Administrator access
+- Responsive design
+
+## ☁️ Deployment
+
+The application is deployed using:
+
+- Vercel for frontend hosting
+- Render for backend hosting
+- MongoDB Atlas for database management
+- Cloudinary for audio storage
+
+## 🔮 Future Enhancements
+
+- Additional voice customization
+- Dark mode
+- Speech-to-text conversion
+- Additional document formats
+- Advanced analytics
+- Improved accessibility
+
+## 🎯 Learning Outcomes
+
+This project provides practical experience in:
+
+- Full-stack web development
+- REST API development
+- Database integration
+- Authentication and authorization
+- Artificial intelligence integration
+- Cloud storage management
+- API testing
+- Production deployment
+
+## 👨‍💻 Developer
+
+**Kaipa Venkata Raja Vardhan Reddy**
 
 B.Tech – Computer Science and Engineering
 
+GitHub: https://github.com/rajavardhankaipa3
 
+## 🙏 Acknowledgements
 
-Developed as a Web Development Internship Project.
+- Microsoft Edge TTS
+- Groq
+- MongoDB
+- Cloudinary
+- React
+- Express.js
+- Vercel
+- Render
 
+---
 
-
+⭐ If you find this project useful, consider starring the repository.
