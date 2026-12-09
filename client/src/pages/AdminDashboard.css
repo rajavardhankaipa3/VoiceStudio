@@ -1,0 +1,589 @@
+
+/* ==========================================
+   1. Dashboard Container
+   ========================================== */
+
+.admin-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 36px 24px 60px;
+  color: #e2e8f0;
+  box-sizing: border-box;
+}
+
+.admin-container *,
+.admin-container *::before,
+.admin-container *::after {
+  box-sizing: border-box;
+}
+
+/* ==========================================
+   2. Dashboard Header
+   ========================================== */
+
+.admin-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.admin-eyebrow {
+  color: #a78bfa;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.admin-header h1 {
+  color: #f8fafc;
+  font-size: 34px;
+  margin: 8px 0;
+}
+
+.admin-header p {
+  color: #94a3b8;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* ==========================================
+   3. Dashboard Panels
+   ========================================== */
+
+.admin-panel {
+  background: #111827;
+  border: 1px solid #293548;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.admin-panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.admin-panel-heading h2 {
+  color: #f8fafc;
+  font-size: 21px;
+  margin: 0;
+}
+
+.admin-panel-heading p {
+  color: #94a3b8;
+  font-size: 14px;
+  margin: 6px 0 0;
+}
+
+/* ==========================================
+   4. Administrator Profile
+   ========================================== */
+
+.admin-profile-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.admin-profile-grid > div {
+  background: #1e293b;
+  padding: 18px;
+  border-radius: 10px;
+  min-width: 0;
+}
+
+.admin-profile-grid span {
+  display: block;
+  color: #94a3b8;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.admin-profile-grid strong {
+  display: block;
+  color: #f8fafc;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   5. Dashboard Statistics
+   ========================================== */
+
+.admin-statistics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.admin-stat-card {
+  background: #111827;
+  border: 1px solid #293548;
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.admin-stat-card > span {
+  color: #94a3b8;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.admin-stat-card strong {
+  display: block;
+  font-size: 38px;
+  color: #a78bfa;
+  margin: 12px 0;
+}
+
+.admin-stat-card p {
+  color: #94a3b8;
+  font-size: 13px;
+  margin: 0;
+}
+
+.admin-stat-card .admin-green {
+  color: #4ade80;
+}
+
+.admin-stat-card .admin-red {
+  color: #f87171;
+}
+
+/* ==========================================
+   6. Search and Filters
+   ========================================== */
+
+.admin-search-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.admin-search-form input {
+  flex: 1;
+  min-width: 0;
+}
+
+.admin-container input,
+.admin-container select {
+  background: #1e293b;
+  color: #f8fafc;
+  border: 1px solid #475569;
+  border-radius: 9px;
+  padding: 11px 14px;
+  font: inherit;
+  font-size: 14px;
+  outline: none;
+}
+
+.admin-container input:focus,
+.admin-container select:focus {
+  border-color: #a78bfa;
+  box-shadow: 0 0 0 3px rgba(167, 139, 250, 0.15);
+}
+
+.admin-container input::placeholder {
+  color: #94a3b8;
+}
+
+.admin-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.admin-filters label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #cbd5e1;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.admin-filters select {
+  min-width: 145px;
+}
+
+.admin-result-count {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+/* ==========================================
+   7. Buttons
+   ========================================== */
+
+.admin-button {
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 10px 15px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, opacity 0.2s;
+  white-space: nowrap;
+}
+
+.admin-button:hover:not(:disabled) {
+  filter: brightness(1.12);
+}
+
+.admin-button:focus-visible,
+.admin-close:focus-visible {
+  outline: 2px solid #c4b5fd;
+  outline-offset: 3px;
+}
+
+.admin-button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.admin-primary {
+  background: #7c3aed;
+  color: #ffffff;
+}
+
+.admin-secondary {
+  background: #1e293b;
+  border-color: #475569;
+  color: #e2e8f0;
+}
+
+.admin-view {
+  background: #1e3a5f;
+  color: #93c5fd;
+}
+
+.admin-danger {
+  background: #7f1d1d;
+  color: #fecaca;
+}
+
+.admin-activate {
+  background: #14532d;
+  color: #bbf7d0;
+}
+
+/* ==========================================
+   8. Users Table
+   ========================================== */
+
+.admin-table-wrapper {
+  overflow-x: auto;
+  border: 1px solid #334155;
+  border-radius: 12px;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 850px;
+  text-align: left;
+}
+
+.admin-table thead {
+  background: #1e293b;
+}
+
+.admin-table th {
+  padding: 16px;
+  color: #94a3b8;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.admin-table td {
+  padding: 16px;
+  border-top: 1px solid #293548;
+  color: #cbd5e1;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.admin-table td strong {
+  color: #f8fafc;
+}
+
+.admin-table tbody tr:hover {
+  background: #182235;
+}
+
+.admin-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.admin-protected {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+/* ==========================================
+   9. Account Status and Role Labels
+   ========================================== */
+
+.admin-badge {
+  display: inline-block;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.admin-badge.active {
+  background: #14532d;
+  color: #86efac;
+}
+
+.admin-badge.inactive {
+  background: #7f1d1d;
+  color: #fca5a5;
+}
+
+.admin-badge.administrator {
+  background: #4c1d95;
+  color: #ddd6fe;
+}
+
+.admin-badge.member {
+  background: #334155;
+  color: #cbd5e1;
+}
+
+/* ==========================================
+   10. Pagination
+   ========================================== */
+
+.admin-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.admin-pagination span {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.admin-pagination > div {
+  display: flex;
+  gap: 10px;
+}
+
+/* ==========================================
+   11. Loading and Empty States
+   ========================================== */
+
+.admin-empty-state {
+  text-align: center;
+  padding: 48px 20px;
+  color: #94a3b8;
+}
+
+.admin-empty-state h3 {
+  color: #e2e8f0;
+  margin: 0 0 10px;
+}
+
+/* ==========================================
+   12. Success and Error Messages
+   ========================================== */
+
+.admin-alert {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  border-radius: 10px;
+  padding: 15px 18px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.admin-success {
+  background: #052e16;
+  border: 1px solid #166534;
+  color: #86efac;
+}
+
+.admin-error {
+  background: #450a0a;
+  border: 1px solid #991b1b;
+  color: #fca5a5;
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.admin-alert button {
+  background: transparent;
+  border: none;
+  color: inherit;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* ==========================================
+   13. Modal Windows
+   ========================================== */
+
+.admin-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.82);
+  backdrop-filter: blur(5px);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.admin-modal {
+  width: 100%;
+  max-width: 520px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #111827;
+  border: 1px solid #475569;
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+.admin-modal h2 {
+  color: #f8fafc;
+  margin-top: 0;
+}
+
+.admin-modal p {
+  color: #cbd5e1;
+  line-height: 1.7;
+}
+
+.admin-close {
+  border: none;
+  background: transparent;
+  color: #94a3b8;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.admin-details {
+  margin-bottom: 24px;
+}
+
+.admin-details dt {
+  color: #94a3b8;
+  font-size: 12px;
+  margin-top: 14px;
+}
+
+.admin-details dd {
+  color: #f8fafc;
+  margin: 5px 0 0;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.admin-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.admin-confirm-description {
+  font-size: 14px;
+}
+
+/* ==========================================
+   14. Tablet Responsive Design
+   ========================================== */
+
+@media (max-width: 1024px) {
+  .admin-profile-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .admin-statistics {
+    gap: 12px;
+  }
+
+  .admin-stat-card {
+    padding: 18px;
+  }
+}
+
+/* ==========================================
+   15. Mobile Responsive Design
+   ========================================== */
+
+@media (max-width: 640px) {
+  .admin-container {
+    padding: 24px 14px 40px;
+  }
+
+  .admin-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .admin-header h1 {
+    font-size: 27px;
+  }
+
+  .admin-profile-grid,
+  .admin-statistics {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-panel {
+    padding: 16px;
+  }
+
+  .admin-search-form {
+    flex-direction: column;
+  }
+
+  .admin-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .admin-filters select {
+    width: 100%;
+  }
+
+  .admin-pagination {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .admin-pagination > div {
+    justify-content: space-between;
+  }
+
+  .admin-modal {
+    padding: 20px;
+  }
+}
