@@ -7,7 +7,7 @@ VoiceStudio is a full-stack web application that converts written text into natu
 - Frontend: https://voice-studio-sigma-three.vercel.app
 - Backend: https://voicestudio-backend-ilwg.onrender.com
 - GitHub: https://github.com/rajavardhankaipa3/VoiceStudio
-- Demonstration: https://drive.google.com/file/d/1BvgifDYVqilszV3FI8A6u3-G9OIkJNp0/view?usp=sharing 
+- Demonstration: https://drive.google.com/file/d/1BvgifDYVqilszV3FI8A6u3-G9OIkJNp0/view?usp=sharing
 
 ## 🚀 Features
 
